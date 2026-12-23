@@ -13,7 +13,7 @@
 4. If Windows SmartScreen appears, click **More info**, then **Run anyway**. It appears because the app is not code-signed. The source of `YatoTweak.exe` is in `Launcher/YatoTweak.cs`.
 5. Accept the administrator prompt.
 
-The app opens in Arabic or English, following your Windows language. You can switch in **Settings**.
+The app opens in Arabic. You can switch to English in **Settings**, and the app remembers your choice.
 
 ## Before you change anything
 
@@ -58,7 +58,7 @@ Open the menu, then **Logs**. Every run is saved in `%LOCALAPPDATA%\YatoTweak\Lo
 4. إذا ظهرت رسالة «حماية ويندوز» فاضغط «مزيد من المعلومات» ثم «تشغيل على أي حال». تظهر لأن الملف غير موقَّع رقمياً، ومصدر `YatoTweak.exe` موجود في `Launcher/YatoTweak.cs`.
 5. وافق على نافذة صلاحيات المسؤول.
 
-يفتح البرنامج بالعربية أو بالإنجليزية حسب لغة ويندوز عندك، ويمكنك التبديل من **الإعدادات**.
+يفتح البرنامج بالعربية، ويمكنك التبديل إلى الإنجليزية من **الإعدادات**، ويتذكر البرنامج اختيارك.
 
 ## قبل أي تغيير
 
