@@ -16,7 +16,7 @@ Gaming Mode picks the changes that help games run smoother and removes clutter, 
 - Disable Microsoft Store app suggestions in search
 - Disable Enhance Pointer Precision (mouse acceleration)
 - Disable widgets on the taskbar & lock screen
-- Hide Chat (meet now) icon on the taskbar
+- Hide Chat (Meet Now) icon on the taskbar
 - Disable sharing downloaded updates with other PCs
 - Stop Microsoft Edge from running in the background
 - Disable PowerShell 7 telemetry
@@ -24,7 +24,7 @@ Gaming Mode picks the changes that help games run smoother and removes clutter, 
 - Turn on hardware-accelerated GPU scheduling
 - Turn on Windows Game Mode
 - Turn on optimizations for windowed games
-- Turn off power saving on the cable network card
+- Turn off power saving on the wired network card
 
 It also creates a new system restore point before applying.
 

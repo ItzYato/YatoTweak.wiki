@@ -11,7 +11,7 @@ Press the round **Scan** button. It checks:
 - The system drive: free space and drive type.
 - The graphics driver: how old it is, with a link to the drivers page.
 - Power settings, Game Mode, hardware-accelerated GPU scheduling and Memory integrity.
-- A pending restart, the number of startup apps, and heavy maker software such as MSI Center or Armoury Crate that does not match your hardware.
+- A pending restart, the number of startup apps, and heavy manufacturer software such as MSI Center or Armoury Crate that does not match your hardware.
 
 Every point comes with advice. You can copy the report as text ready for Discord, or save it as an image where you choose.
 
@@ -21,7 +21,7 @@ Windows updates sometimes put settings back. This check compares the changes you
 
 ## Connection check
 
-- Ping, jitter and packet loss to data centres in the UAE, Frankfurt, Paris and London.
+- Ping, jitter and packet loss to data centers in the UAE, Frankfurt, Paris and London.
 - A ping to your own router, to tell whether spikes come from your home network or from your provider.
 - Your connection type and link speed.
 - A real download and upload test through Cloudflare (it can use about half a gigabyte of data), with the ping measured during the test and given a grade.
