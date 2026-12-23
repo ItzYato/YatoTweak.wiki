@@ -1,6 +1,6 @@
 # YatoTweak Wiki
 
-YatoTweak is a free app that makes Windows 11 lighter and quieter for gaming and everyday use. It is built on [Win11Debloat](https://github.com/Raphire/Win11Debloat) by Raphire and adds an Arabic interface, Gaming Mode, settings backups, PC tools and extra gaming tweaks.
+YatoTweak is a free app that makes Windows 11 lighter and quieter for gaming and everyday use. It has an Arabic interface, Gaming Mode, settings backups, PC tools and extra gaming tweaks.
 
 **[Download the latest version](https://github.com/ItzYato/YatoTweak/releases/latest)**
 
@@ -19,7 +19,7 @@ YatoTweak is a free app that makes Windows 11 lighter and quieter for gaming and
 
 # دليل YatoTweak
 
-YatoTweak برنامج مجاني يجعل ويندوز 11 أخفّ وأهدأ للألعاب والاستخدام اليومي. بُني على مشروع [Win11Debloat](https://github.com/Raphire/Win11Debloat) من Raphire، وأُضيفت إليه واجهة عربية، ووضع الألعاب، ونسخ احتياطية للإعدادات، وأدوات لفحص الجهاز، وتعديلات إضافية للألعاب.
+YatoTweak برنامج مجاني يجعل ويندوز 11 أخفّ وأهدأ للألعاب والاستخدام اليومي. فيه واجهة عربية، ووضع الألعاب، ونسخ احتياطية للإعدادات، وأدوات لفحص الجهاز، وتعديلات إضافية للألعاب.
 
 **[تحميل آخر إصدار](https://github.com/ItzYato/YatoTweak/releases/latest)**
 
